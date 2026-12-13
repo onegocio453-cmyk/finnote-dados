@@ -1,31 +1,31 @@
 {
  "fonte": "Tesouro Transparente (Taxas dos Títulos Ofertados pelo Tesouro Direto)",
- "data_base": "2026-12-10",
- "gerado_em": "2026-12-12T05:57+00:00",
+ "data_base": "2026-12-11",
+ "gerado_em": "2026-12-13T04:37+00:00",
  "titulos": [
   {
    "tipo": "educa",
    "nome": "Tesouro Educa+",
    "venc": "2030-12-15",
-   "taxa_compra": 7.03,
-   "taxa_venda": 7.15,
-   "pu_compra": 3425.48
+   "taxa_compra": 7.01,
+   "taxa_venda": 7.13,
+   "pu_compra": 3429.45
   },
   {
    "tipo": "educa",
    "nome": "Tesouro Educa+",
    "venc": "2031-12-15",
-   "taxa_compra": 7.17,
-   "taxa_venda": 7.29,
-   "pu_compra": 4037.77
+   "taxa_compra": 7.16,
+   "taxa_venda": 7.28,
+   "pu_compra": 4041.93
   },
   {
    "tipo": "educa",
    "nome": "Tesouro Educa+",
    "venc": "2032-12-15",
-   "taxa_compra": 7.36,
-   "taxa_venda": 7.48,
-   "pu_compra": 3746.64
+   "taxa_compra": 7.35,
+   "taxa_venda": 7.47,
+   "pu_compra": 3750.87
   },
   {
    "tipo": "educa",
@@ -33,7 +33,7 @@
    "venc": "2033-12-15",
    "taxa_compra": 7.44,
    "taxa_venda": 7.56,
-   "pu_compra": 3479.93
+   "pu_compra": 3482.78
   },
   {
    "tipo": "educa",
@@ -41,7 +41,7 @@
    "venc": "2034-12-15",
    "taxa_compra": 7.48,
    "taxa_venda": 7.6,
-   "pu_compra": 3233.3
+   "pu_compra": 3235.95
   },
   {
    "tipo": "educa",
@@ -49,7 +49,7 @@
    "venc": "2035-12-15",
    "taxa_compra": 7.49,
    "taxa_venda": 7.61,
-   "pu_compra": 3007.41
+   "pu_compra": 3009.87
   },
   {
    "tipo": "educa",
@@ -57,7 +57,7 @@
    "venc": "2036-12-15",
    "taxa_compra": 7.47,
    "taxa_venda": 7.59,
-   "pu_compra": 2802.73
+   "pu_compra": 2805.03
   },
   {
    "tipo": "educa",
@@ -65,95 +65,95 @@
    "venc": "2037-12-15",
    "taxa_compra": 7.43,
    "taxa_venda": 7.55,
-   "pu_compra": 2617.21
+   "pu_compra": 2619.34
   },
   {
    "tipo": "educa",
    "nome": "Tesouro Educa+",
    "venc": "2038-12-15",
-   "taxa_compra": 7.39,
-   "taxa_venda": 7.51,
-   "pu_compra": 2446.2
+   "taxa_compra": 7.38,
+   "taxa_venda": 7.5,
+   "pu_compra": 2450.32
   },
   {
    "tipo": "educa",
    "nome": "Tesouro Educa+",
    "venc": "2039-12-15",
-   "taxa_compra": 7.34,
-   "taxa_venda": 7.46,
-   "pu_compra": 2290.21
+   "taxa_compra": 7.32,
+   "taxa_venda": 7.44,
+   "pu_compra": 2296.5
   },
   {
    "tipo": "educa",
    "nome": "Tesouro Educa+",
    "venc": "2040-12-15",
-   "taxa_compra": 7.3,
-   "taxa_venda": 7.42,
-   "pu_compra": 2143.42
+   "taxa_compra": 7.27,
+   "taxa_venda": 7.39,
+   "pu_compra": 2151.96
   },
   {
    "tipo": "educa",
    "nome": "Tesouro Educa+",
    "venc": "2041-12-15",
-   "taxa_compra": 7.26,
-   "taxa_venda": 7.38,
-   "pu_compra": 2007.45
+   "taxa_compra": 7.22,
+   "taxa_venda": 7.34,
+   "pu_compra": 2018.33
   },
   {
    "tipo": "educa",
    "nome": "Tesouro Educa+",
    "venc": "2042-12-15",
-   "taxa_compra": 7.23,
-   "taxa_venda": 7.35,
-   "pu_compra": 1879.19
+   "taxa_compra": 7.18,
+   "taxa_venda": 7.3,
+   "pu_compra": 1892.43
   },
   {
    "tipo": "educa",
    "nome": "Tesouro Educa+",
    "venc": "2043-12-15",
-   "taxa_compra": 7.2,
-   "taxa_venda": 7.32,
-   "pu_compra": 1759.96
+   "taxa_compra": 7.16,
+   "taxa_venda": 7.28,
+   "pu_compra": 1770.82
   },
   {
    "tipo": "educa",
    "nome": "Tesouro Educa+",
    "venc": "2044-12-15",
-   "taxa_compra": 7.18,
-   "taxa_venda": 7.3,
-   "pu_compra": 1646.98
+   "taxa_compra": 7.14,
+   "taxa_venda": 7.26,
+   "pu_compra": 1657.76
   },
   {
    "tipo": "educa",
    "nome": "Tesouro Educa+",
    "venc": "2045-12-15",
-   "taxa_compra": 7.17,
-   "taxa_venda": 7.29,
-   "pu_compra": 1539.6
+   "taxa_compra": 7.13,
+   "taxa_venda": 7.25,
+   "pu_compra": 1550.25
   },
   {
    "tipo": "educa",
    "nome": "Tesouro Educa+",
    "venc": "2046-12-15",
-   "taxa_compra": 7.16,
-   "taxa_venda": 7.28,
-   "pu_compra": 1439.58
+   "taxa_compra": 7.12,
+   "taxa_venda": 7.24,
+   "pu_compra": 1450.07
   },
   {
    "tipo": "educa",
    "nome": "Tesouro Educa+",
    "venc": "2047-12-15",
-   "taxa_compra": 7.16,
-   "taxa_venda": 7.28,
-   "pu_compra": 1344.12
+   "taxa_compra": 7.12,
+   "taxa_venda": 7.24,
+   "pu_compra": 1354.42
   },
   {
    "tipo": "educa",
    "nome": "Tesouro Educa+",
    "venc": "2048-12-15",
-   "taxa_compra": 7.16,
-   "taxa_venda": 7.28,
-   "pu_compra": 1254.99
+   "taxa_compra": 7.12,
+   "taxa_venda": 7.24,
+   "pu_compra": 1265.08
   },
   {
    "tipo": "igpm",
@@ -161,55 +161,55 @@
    "venc": "2031-01-01",
    "taxa_compra": 7.61,
    "taxa_venda": 7.73,
-   "pu_compra": 8237.52
+   "pu_compra": 8247.14
   },
   {
    "tipo": "ltn",
    "nome": "Tesouro Prefixado",
    "venc": "2027-01-01",
-   "taxa_compra": 13.52,
-   "taxa_venda": 13.64,
-   "pu_compra": 992.97
+   "taxa_compra": 13.53,
+   "taxa_venda": 13.65,
+   "pu_compra": 993.47
   },
   {
    "tipo": "ltn",
    "nome": "Tesouro Prefixado",
    "venc": "2028-01-01",
-   "taxa_compra": 13.63,
-   "taxa_venda": 13.75,
-   "pu_compra": 874.26
+   "taxa_compra": 13.65,
+   "taxa_venda": 13.77,
+   "pu_compra": 874.54
   },
   {
    "tipo": "ltn",
    "nome": "Tesouro Prefixado",
    "venc": "2029-01-01",
-   "taxa_compra": 13.86,
-   "taxa_venda": 13.98,
-   "pu_compra": 767.79
+   "taxa_compra": 13.83,
+   "taxa_venda": 13.95,
+   "pu_compra": 768.6
   },
   {
    "tipo": "ltn",
    "nome": "Tesouro Prefixado",
    "venc": "2031-01-01",
-   "taxa_compra": 14.28,
-   "taxa_venda": 14.4,
-   "pu_compra": 584.43
+   "taxa_compra": 14.23,
+   "taxa_venda": 14.35,
+   "pu_compra": 585.77
   },
   {
    "tipo": "ltn",
    "nome": "Tesouro Prefixado",
    "venc": "2032-01-01",
-   "taxa_compra": 14.41,
-   "taxa_venda": 14.53,
-   "pu_compra": 508.49
+   "taxa_compra": 14.36,
+   "taxa_venda": 14.48,
+   "pu_compra": 509.88
   },
   {
    "tipo": "ntnb",
    "nome": "Tesouro IPCA+ com Juros Semestrais",
    "venc": "2030-08-15",
-   "taxa_compra": 7.34,
-   "taxa_venda": 7.46,
-   "pu_compra": 4690.45
+   "taxa_compra": 7.33,
+   "taxa_venda": 7.45,
+   "pu_compra": 4695.69
   },
   {
    "tipo": "ntnb",
@@ -217,63 +217,63 @@
    "venc": "2032-08-15",
    "taxa_compra": 7.48,
    "taxa_venda": 7.6,
-   "pu_compra": 4574.14
+   "pu_compra": 4577.88
   },
   {
    "tipo": "ntnb",
    "nome": "Tesouro IPCA+ com Juros Semestrais",
    "venc": "2035-05-15",
-   "taxa_compra": 7.45,
-   "taxa_venda": 7.57,
-   "pu_compra": 4405.76
+   "taxa_compra": 7.44,
+   "taxa_venda": 7.56,
+   "pu_compra": 4412.06
   },
   {
    "tipo": "ntnb",
    "nome": "Tesouro IPCA+ com Juros Semestrais",
    "venc": "2037-05-15",
-   "taxa_compra": 7.35,
-   "taxa_venda": 7.47,
-   "pu_compra": 4371.53
+   "taxa_compra": 7.34,
+   "taxa_venda": 7.46,
+   "pu_compra": 4378.22
   },
   {
    "tipo": "ntnb",
    "nome": "Tesouro IPCA+ com Juros Semestrais",
    "venc": "2040-08-15",
-   "taxa_compra": 7.26,
-   "taxa_venda": 7.38,
-   "pu_compra": 4389.74
+   "taxa_compra": 7.22,
+   "taxa_venda": 7.34,
+   "pu_compra": 4408.17
   },
   {
    "tipo": "ntnb",
    "nome": "Tesouro IPCA+ com Juros Semestrais",
    "venc": "2045-05-15",
-   "taxa_compra": 7.21,
-   "taxa_venda": 7.33,
-   "pu_compra": 4256.17
+   "taxa_compra": 7.18,
+   "taxa_venda": 7.3,
+   "pu_compra": 4272.59
   },
   {
    "tipo": "ntnb",
    "nome": "Tesouro IPCA+ com Juros Semestrais",
    "venc": "2050-08-15",
-   "taxa_compra": 7.23,
-   "taxa_venda": 7.35,
-   "pu_compra": 4251.14
+   "taxa_compra": 7.19,
+   "taxa_venda": 7.31,
+   "pu_compra": 4273.57
   },
   {
    "tipo": "ntnb",
    "nome": "Tesouro IPCA+ com Juros Semestrais",
    "venc": "2055-05-15",
-   "taxa_compra": 7.2,
-   "taxa_venda": 7.32,
-   "pu_compra": 4154.23
+   "taxa_compra": 7.17,
+   "taxa_venda": 7.29,
+   "pu_compra": 4172.65
   },
   {
    "tipo": "ntnb",
    "nome": "Tesouro IPCA+ com Juros Semestrais",
    "venc": "2060-08-15",
-   "taxa_compra": 7.22,
-   "taxa_venda": 7.34,
-   "pu_compra": 4180.74
+   "taxa_compra": 7.19,
+   "taxa_venda": 7.31,
+   "pu_compra": 4199.69
   },
   {
    "tipo": "ntnbp",
@@ -281,7 +281,7 @@
    "venc": "2029-05-15",
    "taxa_compra": 7.15,
    "taxa_venda": 7.27,
-   "pu_compra": 4056.79
+   "pu_compra": 4060.06
   },
   {
    "tipo": "ntnbp",
@@ -289,151 +289,151 @@
    "venc": "2032-08-15",
    "taxa_compra": 7.53,
    "taxa_venda": 7.65,
-   "pu_compra": 3177.98
+   "pu_compra": 3180.59
   },
   {
    "tipo": "ntnbp",
    "nome": "Tesouro IPCA+",
    "venc": "2035-05-15",
-   "taxa_compra": 7.48,
-   "taxa_venda": 7.6,
-   "pu_compra": 2618.24
+   "taxa_compra": 7.46,
+   "taxa_venda": 7.58,
+   "pu_compra": 2624.47
   },
   {
    "tipo": "ntnbp",
    "nome": "Tesouro IPCA+",
    "venc": "2040-08-15",
-   "taxa_compra": 7.21,
-   "taxa_venda": 7.33,
-   "pu_compra": 1857.34
+   "taxa_compra": 7.16,
+   "taxa_venda": 7.28,
+   "pu_compra": 1870.67
   },
   {
    "tipo": "ntnbp",
    "nome": "Tesouro IPCA+",
    "venc": "2045-05-15",
-   "taxa_compra": 7.15,
-   "taxa_venda": 7.27,
-   "pu_compra": 1351.84
+   "taxa_compra": 7.11,
+   "taxa_venda": 7.23,
+   "pu_compra": 1362.21
   },
   {
    "tipo": "ntnbp",
    "nome": "Tesouro IPCA+",
    "venc": "2050-08-15",
-   "taxa_compra": 7.19,
-   "taxa_venda": 7.31,
-   "pu_compra": 934.55
+   "taxa_compra": 7.14,
+   "taxa_venda": 7.26,
+   "pu_compra": 945.63
   },
   {
    "tipo": "ntnf",
    "nome": "Tesouro Prefixado com Juros Semestrais",
    "venc": "2027-01-01",
-   "taxa_compra": 13.61,
-   "taxa_venda": 13.73,
-   "pu_compra": 1041.4
+   "taxa_compra": 13.62,
+   "taxa_venda": 13.74,
+   "pu_compra": 1041.92
   },
   {
    "tipo": "ntnf",
    "nome": "Tesouro Prefixado com Juros Semestrais",
    "venc": "2029-01-01",
-   "taxa_compra": 13.74,
-   "taxa_venda": 13.86,
-   "pu_compra": 983.6
+   "taxa_compra": 13.72,
+   "taxa_venda": 13.84,
+   "pu_compra": 984.42
   },
   {
    "tipo": "ntnf",
    "nome": "Tesouro Prefixado com Juros Semestrais",
    "venc": "2031-01-01",
-   "taxa_compra": 14.26,
-   "taxa_venda": 14.38,
-   "pu_compra": 924.63
+   "taxa_compra": 14.21,
+   "taxa_venda": 14.33,
+   "pu_compra": 926.42
   },
   {
    "tipo": "ntnf",
    "nome": "Tesouro Prefixado com Juros Semestrais",
    "venc": "2033-01-01",
-   "taxa_compra": 14.49,
-   "taxa_venda": 14.61,
-   "pu_compra": 877.11
+   "taxa_compra": 14.44,
+   "taxa_venda": 14.56,
+   "pu_compra": 879.24
   },
   {
    "tipo": "ntnf",
    "nome": "Tesouro Prefixado com Juros Semestrais",
    "venc": "2035-01-01",
-   "taxa_compra": 14.56,
-   "taxa_venda": 14.68,
-   "pu_compra": 843.7
+   "taxa_compra": 14.52,
+   "taxa_venda": 14.64,
+   "pu_compra": 845.67
   },
   {
    "tipo": "ntnf",
    "nome": "Tesouro Prefixado com Juros Semestrais",
    "venc": "2037-01-01",
-   "taxa_compra": 14.53,
-   "taxa_venda": 14.65,
-   "pu_compra": 820.78
+   "taxa_compra": 14.48,
+   "taxa_venda": 14.6,
+   "pu_compra": 823.29
   },
   {
    "tipo": "renda",
    "nome": "Tesouro Renda+ Aposentadoria Extra",
    "venc": "2049-12-15",
-   "taxa_compra": 7.28,
-   "taxa_venda": 7.4,
-   "pu_compra": 2084.6
+   "taxa_compra": 7.25,
+   "taxa_venda": 7.37,
+   "pu_compra": 2092.56
   },
   {
    "tipo": "renda",
    "nome": "Tesouro Renda+ Aposentadoria Extra",
    "venc": "2054-12-15",
-   "taxa_compra": 7.22,
-   "taxa_venda": 7.34,
-   "pu_compra": 1483.09
+   "taxa_compra": 7.18,
+   "taxa_venda": 7.3,
+   "pu_compra": 1493.01
   },
   {
    "tipo": "renda",
    "nome": "Tesouro Renda+ Aposentadoria Extra",
    "venc": "2059-12-15",
-   "taxa_compra": 7.17,
-   "taxa_venda": 7.29,
-   "pu_compra": 1058.93
+   "taxa_compra": 7.13,
+   "taxa_venda": 7.25,
+   "pu_compra": 1068.01
   },
   {
    "tipo": "renda",
    "nome": "Tesouro Renda+ Aposentadoria Extra",
    "venc": "2064-12-15",
-   "taxa_compra": 7.17,
-   "taxa_venda": 7.29,
-   "pu_compra": 750.72
+   "taxa_compra": 7.13,
+   "taxa_venda": 7.25,
+   "pu_compra": 758.56
   },
   {
    "tipo": "renda",
    "nome": "Tesouro Renda+ Aposentadoria Extra",
    "venc": "2069-12-15",
-   "taxa_compra": 7.17,
-   "taxa_venda": 7.29,
-   "pu_compra": 532.13
+   "taxa_compra": 7.14,
+   "taxa_venda": 7.26,
+   "pu_compra": 537.15
   },
   {
    "tipo": "renda",
    "nome": "Tesouro Renda+ Aposentadoria Extra",
    "venc": "2074-12-15",
-   "taxa_compra": 7.18,
-   "taxa_venda": 7.3,
-   "pu_compra": 375.93
+   "taxa_compra": 7.15,
+   "taxa_venda": 7.27,
+   "pu_compra": 380.01
   },
   {
    "tipo": "renda",
    "nome": "Tesouro Renda+ Aposentadoria Extra",
    "venc": "2079-12-15",
-   "taxa_compra": 7.19,
-   "taxa_venda": 7.31,
-   "pu_compra": 265.32
+   "taxa_compra": 7.17,
+   "taxa_venda": 7.29,
+   "pu_compra": 267.55
   },
   {
    "tipo": "renda",
    "nome": "Tesouro Renda+ Aposentadoria Extra",
    "venc": "2084-12-15",
-   "taxa_compra": 7.19,
-   "taxa_venda": 7.31,
-   "pu_compra": 187.89
+   "taxa_compra": 7.17,
+   "taxa_venda": 7.29,
+   "pu_compra": 189.65
   },
   {
    "tipo": "selic",
@@ -441,31 +441,31 @@
    "venc": "2027-03-01",
    "taxa_compra": 0.06,
    "taxa_venda": 0.07,
-   "pu_compra": 20487.74
+   "pu_compra": 20498.23
   },
   {
    "tipo": "selic",
    "nome": "Tesouro Selic",
    "venc": "2028-03-01",
-   "taxa_compra": 0.05,
-   "taxa_venda": 0.06,
-   "pu_compra": 20478.69
+   "taxa_compra": 0.04,
+   "taxa_venda": 0.05,
+   "pu_compra": 20489.89
   },
   {
    "tipo": "selic",
    "nome": "Tesouro Selic",
    "venc": "2029-03-01",
-   "taxa_compra": 0.06,
-   "taxa_venda": 0.07,
-   "pu_compra": 20464.61
+   "taxa_compra": 0.05,
+   "taxa_venda": 0.06,
+   "pu_compra": 20476.77
   },
   {
    "tipo": "selic",
    "nome": "Tesouro Selic",
    "venc": "2031-03-01",
-   "taxa_compra": 0.12,
-   "taxa_venda": 0.13,
-   "pu_compra": 20391.15
+   "taxa_compra": 0.11,
+   "taxa_venda": 0.12,
+   "pu_compra": 20405.01
   }
  ]
 }
