@@ -1,5 +1,6 @@
 # FinNote: atualiza as taxas do Tesouro Direto automaticamente.
 # Roda sozinho de segunda a sábado, às 09h17 e às 18h17 (horário de Brasília).
+# Também faz uma consulta simples ao Supabase, para o projeto não ser pausado por falta de uso.
 name: Atualizar taxas do Tesouro
 
 on:
@@ -16,6 +17,15 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+
+      - name: Manter o Supabase ativo
+        continue-on-error: true
+        env:
+          SUPABASE_URL: https://zdontkrzatfmlnaigvgz.supabase.co
+          SUPABASE_ANON_KEY: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inpkb250a3J6YXRmbWxuYWlndmd6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODE5NjA2MzQsImV4cCI6MjA5NzUzNjYzNH0.g3lhHDtOQ1DAryn7VXv7roGPq0hc9jjWYVQE-ncGXDU
+        run: |
+          code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 60 "$SUPABASE_URL/rest/v1/finnote_dados?select=atualizado_em&limit=1" -H "apikey: $SUPABASE_ANON_KEY" -H "Authorization: Bearer $SUPABASE_ANON_KEY")
+          echo "Supabase respondeu com o código $code"
 
       - name: Baixar a tabela do Tesouro e gerar tesouro.json
         run: |
